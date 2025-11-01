@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TechVisionの最新ニュース、プレスリリース、技術ブログ">
+    <meta name="keywords" content="ニュース, プレスリリース, 技術ブログ, IT情報">
+    <title>ニュース | TechVision株式会社</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .filter-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 3rem;
+        }
+
+        .filter-btn {
+            padding: 0.75rem 1.5rem;
+            border: 2px solid var(--border-color);
+            background: white;
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            color: var(--text-dark);
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--gradient-primary);
+            color: white;
+            border-color: transparent;
+        }
+
+        .news-card {
+            transition: opacity 0.3s ease, transform 0.3s ease;
+        }
+
+        .news-category {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .category-news {
+            background: #DBEAFE;
+            color: #1E40AF;
+        }
+
+        .category-press {
+            background: #FCE7F3;
+            color: #9F1239;
+        }
+
+        .category-tech {
+            background: #D1FAE5;
+            color: #065F46;
+        }
+
+        .category-event {
+            background: #FEF3C7;
+            color: #92400E;
+        }
+
+        .news-date {
+            color: var(--text-light);
+            font-size: 0.875rem;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header>
+        <nav>
+            <div class="logo">TechVision</div>
+            <ul class="nav-links">
+                <li><a href="index.html">ホーム</a></li>
+                <li><a href="services.html">サービス</a></li>
+                <li><a href="news.html">ニュース</a></li>
+                <li><a href="careers.html">採用情報</a></li>
+                <li><a href="contact.html">お問い合わせ</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ページヘッダー -->
+    <section class="hero" style="min-height: 50vh;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>ニュース</h1>
+                <p>最新情報、プレスリリース、技術ブログをお届けします</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ニュース一覧 -->
+    <section>
+        <div class="container">
+            <!-- フィルターボタン -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">すべて</button>
+                <button class="filter-btn" data-filter="news">お知らせ</button>
+                <button class="filter-btn" data-filter="press">プレスリリース</button>
+                <button class="filter-btn" data-filter="tech">技術ブログ</button>
+                <button class="filter-btn" data-filter="event">イベント</button>
+            </div>
+
+            <!-- ニュースカード -->
+            <div class="cards-grid">
+                <!-- お知らせ 1 -->
+                <div class="card news-card fade-in" data-category="news">
+                    <span class="news-category category-news">お知らせ</span>
+                    <p class="news-date">2024年1月15日</p>
+                    <h3>大阪支社開設のお知らせ</h3>
+                    <p>
+                        この度、TechVisionは大阪市北区に大阪支社を開設いたしました。
+                        関西エリアのお客様へのサービス提供をさらに強化し、
+                        地域に密着したITソリューションを展開してまいります。
+                    </p>
+                    <p style="margin-top: 1rem;">
+                        <strong>所在地：</strong>大阪府大阪市北区梅田1-1-1<br>
+                        <strong>開設日：</strong>2024年2月1日
+                    </p>
+                </div>
+
+                <!-- プレスリリース 1 -->
+                <div class="card news-card fade-in" data-category="press">
+                    <span class="news-category category-press">プレスリリース</span>
+                    <p class="news-date">2024年1月10日</p>
+                    <h3>新サービス「AI Insights」正式リリース</h3>
+                    <p>
+                        AIを活用したビジネスインテリジェンスプラットフォーム「AI Insights」を正式リリースしました。
+                        企業のデータ分析を自動化し、意思決定を支援する革新的なサービスです。
+                    </p>
+                    <p style="margin-top: 1rem;">
+                        導入企業様には30日間の無料トライアルをご提供しております。
+                    </p>
+                </div>
+
+                <!-- 技術ブログ 1 -->
+                <div class="card news-card fade-in" data-category="tech">
+                    <span class="news-category category-tech">技術ブログ</span>
+                    <p class="news-date">2024年1月5日</p>
+                    <h3>2024年のWebトレンド予測</h3>
+                    <p>
+                        今年注目すべきWeb開発のトレンドについて、当社のエンジニアチームが解説します。
+                        Server Components、Edge Computing、AIアシスタントの統合など、
+                        最新技術の動向をご紹介。
+                    </p>
+                </div>
+
+                <!-- イベント 1 -->
+                <div class="card news-card fade-in" data-category="event">
+                    <span class="news-category category-event">イベント</span>
+                    <p class="news-date">2024年1月3日</p>
+                    <h3>Tech Conference 2024開催のお知らせ</h3>
+                    <p>
+                        2024年3月15日に、当社主催のTech Conference 2024を開催いたします。
+                        最新のテクノロジートレンドやAI活用事例について、
+                        業界のエキスパートが講演します。
+                    </p>
+                    <p style="margin-top: 1rem;">
+                        <strong>日時：</strong>2024年3月15日（金）13:00-18:00<br>
+                        <strong>会場：</strong>東京国際フォーラム
+                    </p>
+                </div>
+
+                <!-- プレスリリース 2 -->
+                <div class="card news-card fade-in" data-category="press">
+                    <span class="news-category category-press">プレスリリース</span>
+                    <p class="news-date">2023年12月20日</p>
+                    <h3>大手製造業A社とDXパートナーシップを締結</h3>
+                    <p>
+                        大手製造業A社とデジタルトランスフォーメーション推進に関する
+                        包括的パートナーシップ契約を締結しました。
+                        製造プロセスの最適化とデータ活用による競争力強化を支援してまいります。
+                    </p>
+                </div>
+
+                <!-- 技術ブログ 2 -->
+                <div class="card news-card fade-in" data-category="tech">
+                    <span class="news-category category-tech">技術ブログ</span>
+                    <p class="news-date">2023年12月15日</p>
+                    <h3>Kubernetes運用のベストプラクティス</h3>
+                    <p>
+                        本番環境でのKubernetes運用において、
+                        当社が実践しているベストプラクティスをご紹介します。
+                        スケーリング戦略、セキュリティ対策、監視手法など、
+                        実践的なノウハウを公開。
+                    </p>
+                </div>
+
+                <!-- お知らせ 2 -->
+                <div class="card news-card fade-in" data-category="news">
+                    <span class="news-category category-news">お知らせ</span>
+                    <p class="news-date">2023年12月10日</p>
+                    <h3>年末年始の営業日についてのご案内</h3>
+                    <p>
+                        年末年始の休業期間についてお知らせいたします。
+                    </p>
+                    <p style="margin-top: 1rem;">
+                        <strong>休業期間：</strong>2023年12月29日（金）〜 2024年1月3日（水）<br>
+                        <strong>営業開始：</strong>2024年1月4日（木）より通常営業
+                    </p>
+                    <p style="margin-top: 1rem;">
+                        休業期間中にいただいたお問い合わせにつきましては、
+                        営業開始日以降に順次対応させていただきます。
+                    </p>
+                </div>
+
+                <!-- 技術ブログ 3 -->
+                <div class="card news-card fade-in" data-category="tech">
+                    <span class="news-category category-tech">技術ブログ</span>
+                    <p class="news-date">2023年12月5日</p>
+                    <h3>生成AIをビジネスに活用する方法</h3>
+                    <p>
+                        ChatGPT、Midjourney、Stable Diffusionなどの生成AIツールを
+                        ビジネスシーンで効果的に活用する方法をご紹介します。
+                        コンテンツ制作、カスタマーサポート、データ分析など、
+                        具体的な活用事例を解説。
+                    </p>
+                </div>
+
+                <!-- プレスリリース 3 -->
+                <div class="card news-card fade-in" data-category="press">
+                    <span class="news-category category-press">プレスリリース</span>
+                    <p class="news-date">2023年11月25日</p>
+                    <h3>「働きがいのある会社」ランキングでベストカンパニーに選出</h3>
+                    <p>
+                        Great Place to Work® Institute Japanが実施する
+                        2024年版「働きがいのある会社」ランキングにおいて、
+                        TechVisionがベストカンパニーに選出されました。
+                    </p>
+                    <p style="margin-top: 1rem;">
+                        従業員の満足度向上と働きやすい環境づくりに継続的に取り組んでまいります。
+                    </p>
+                </div>
+
+                <!-- イベント 2 -->
+                <div class="card news-card fade-in" data-category="event">
+                    <span class="news-category category-event">イベント</span>
+                    <p class="news-date">2023年11月20日</p>
+                    <h3>オンラインセミナー「クラウド移行の成功事例」開催レポート</h3>
+                    <p>
+                        11月15日に開催したオンラインセミナー「クラウド移行の成功事例」には、
+                        300名を超える方々にご参加いただきました。
+                        実際の移行プロジェクトの知見を共有し、多くの質問をいただきました。
+                    </p>
+                    <p style="margin-top: 1rem;">
+                        セミナー資料は参加者の皆様にメールでお送りしております。
+                    </p>
+                </div>
+
+                <!-- 技術ブログ 4 -->
+                <div class="card news-card fade-in" data-category="tech">
+                    <span class="news-category category-tech">技術ブログ</span>
+                    <p class="news-date">2023年11月15日</p>
+                    <h3>React Server Componentsの実践的な使い方</h3>
+                    <p>
+                        Next.js 13で導入されたReact Server Componentsについて、
+                        実際のプロジェクトでの活用方法を解説します。
+                        パフォーマンス最適化、データフェッチング戦略、
+                        キャッシング手法など、実践的なテクニックをご紹介。
+                    </p>
+                </div>
+
+                <!-- お知らせ 3 -->
+                <div class="card news-card fade-in" data-category="news">
+                    <span class="news-category category-news">お知らせ</span>
+                    <p class="news-date">2023年11月10日</p>
+                    <h3>セキュリティ強化のお知らせ</h3>
+                    <p>
+                        お客様の情報セキュリティをさらに強化するため、
+                        当社システムに最新のセキュリティ対策を実施いたしました。
+                    </p>
+                    <p style="margin-top: 1rem;">
+                        <strong>実施内容：</strong><br>
+                        ・多要素認証の導入<br>
+                        ・暗号化通信の強化<br>
+                        ・脆弱性診断の定期実施<br>
+                        ・セキュリティ監視体制の強化
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ニュースレター登録セクション -->
+    <section style="background: var(--bg-light);">
+        <div class="container">
+            <div style="max-width: 600px; margin: 0 auto; text-align: center;">
+                <h2>ニュースレター登録</h2>
+                <p style="margin-bottom: 2rem;">
+                    最新情報や技術ブログの更新をメールでお知らせします。
+                </p>
+                <form style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <input
+                        type="email"
+                        placeholder="メールアドレスを入力"
+                        style="flex: 1; min-width: 250px; padding: 0.875rem 1rem; border: 2px solid var(--border-color); border-radius: var(--border-radius); font-size: 1rem;"
+                        required
+                    >
+                    <button type="submit" class="btn btn-secondary" style="white-space: nowrap;">登録する</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTAセクション -->
+    <section>
+        <div class="container">
+            <div style="background: var(--gradient-hero); color: white; padding: 4rem 3rem; border-radius: var(--border-radius); text-align: center;">
+                <h2 style="color: white; margin-bottom: 1.5rem;">プロジェクトのご相談</h2>
+                <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.125rem; margin-bottom: 2rem;">
+                    お客様のビジネス課題をお聞かせください。最適なソリューションをご提案いたします。
+                </p>
+                <a href="contact.html" class="btn btn-primary">お問い合わせ</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>TechVision株式会社</h4>
+                    <p style="color: rgba(255, 255, 255, 0.7);">
+                        革新的なテクノロジーソリューションで<br>
+                        お客様のビジネスを支援します。
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>サービス</h4>
+                    <ul>
+                        <li><a href="services.html">Webアプリケーション開発</a></li>
+                        <li><a href="services.html">クラウドソリューション</a></li>
+                        <li><a href="services.html">AI・機械学習</a></li>
+                        <li><a href="services.html">モバイルアプリ開発</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>会社情報</h4>
+                    <ul>
+                        <li><a href="index.html">会社概要</a></li>
+                        <li><a href="news.html">ニュース</a></li>
+                        <li><a href="careers.html">採用情報</a></li>
+                        <li><a href="contact.html">お問い合わせ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>お問い合わせ</h4>
+                    <ul style="list-style: none;">
+                        <li style="color: rgba(255, 255, 255, 0.7);">
+                            〒100-0001<br>
+                            東京都千代田区千代田1-1-1
+                        </li>
+                        <li style="color: rgba(255, 255, 255, 0.7); margin-top: 0.5rem;">
+                            TEL: 03-1234-5678<br>
+                            Email: info@techvision.jp
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechVision株式会社. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

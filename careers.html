@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TechVisionの採用情報 - 一緒に未来を創るメンバーを募集しています">
+    <meta name="keywords" content="採用, 求人, エンジニア採用, キャリア">
+    <title>採用情報 | TechVision株式会社</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .benefit-item {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .benefit-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .job-card {
+            background: var(--bg-white);
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .job-badge {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: var(--gradient-primary);
+            color: white;
+            border-radius: 20px;
+            font-size: 0.875rem;
+            font-weight: 600;
+        }
+
+        .job-details {
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 2px solid var(--border-color);
+            display: none;
+        }
+
+        .job-details h4 {
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: var(--text-dark);
+        }
+
+        .job-details ul {
+            margin-left: 1.5rem;
+            color: var(--text-light);
+        }
+
+        .job-details ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .toggle-details {
+            cursor: pointer;
+            color: var(--primary-color);
+            font-weight: 600;
+            background: none;
+            border: none;
+            padding: 0;
+            font-size: 1rem;
+            text-decoration: underline;
+        }
+
+        .toggle-details:hover {
+            color: var(--primary-dark);
+        }
+    </style>
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header>
+        <nav>
+            <div class="logo">TechVision</div>
+            <ul class="nav-links">
+                <li><a href="index.html">ホーム</a></li>
+                <li><a href="services.html">サービス</a></li>
+                <li><a href="news.html">ニュース</a></li>
+                <li><a href="careers.html">採用情報</a></li>
+                <li><a href="contact.html">お問い合わせ</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ページヘッダー -->
+    <section class="hero" style="min-height: 50vh;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>採用情報</h1>
+                <p>一緒に未来を創るメンバーを募集しています</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 企業文化セクション -->
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h2>私たちの文化</h2>
+            </div>
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <p style="font-size: 1.125rem;">
+                    TechVisionは、革新的なテクノロジーへの情熱と、お客様への献身をモットーとしています。
+                    私たちは、チームメンバー一人ひとりの成長を大切にし、
+                    自由な発想と挑戦を奨励する文化を築いています。
+                </p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-item fade-in">
+                    <div class="benefit-icon">🚀</div>
+                    <h4>成長機会</h4>
+                    <p>最新技術に触れ、スキルアップできる環境</p>
+                </div>
+                <div class="benefit-item fade-in">
+                    <div class="benefit-icon">💡</div>
+                    <h4>自由な発想</h4>
+                    <p>アイデアを尊重し、実現をサポート</p>
+                </div>
+                <div class="benefit-item fade-in">
+                    <div class="benefit-icon">🤝</div>
+                    <h4>チームワーク</h4>
+                    <p>協力し合い、共に成長する文化</p>
+                </div>
+                <div class="benefit-item fade-in">
+                    <div class="benefit-icon">⚖️</div>
+                    <h4>ワークライフバランス</h4>
+                    <p>柔軟な働き方で生産性向上</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 福利厚生 -->
+    <section style="background: var(--bg-light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>福利厚生</h2>
+            </div>
+            <div class="cards-grid">
+                <div class="card fade-in">
+                    <h3>働き方</h3>
+                    <ul style="color: var(--text-light); margin-left: 1.5rem;">
+                        <li>フレックスタイム制度</li>
+                        <li>リモートワーク可能</li>
+                        <li>週休2日制（土日祝）</li>
+                        <li>有給休暇（初年度10日）</li>
+                        <li>特別休暇（慶弔、リフレッシュ等）</li>
+                    </ul>
+                </div>
+                <div class="card fade-in">
+                    <h3>手当・補助</h3>
+                    <ul style="color: var(--text-light); margin-left: 1.5rem;">
+                        <li>交通費全額支給</li>
+                        <li>リモートワーク手当</li>
+                        <li>資格取得支援制度</li>
+                        <li>書籍購入補助</li>
+                        <li>技術カンファレンス参加費補助</li>
+                    </ul>
+                </div>
+                <div class="card fade-in">
+                    <h3>保険・年金</h3>
+                    <ul style="color: var(--text-light); margin-left: 1.5rem;">
+                        <li>社会保険完備</li>
+                        <li>厚生年金</li>
+                        <li>雇用保険</li>
+                        <li>労災保険</li>
+                        <li>定期健康診断</li>
+                    </ul>
+                </div>
+                <div class="card fade-in">
+                    <h3>成長支援</h3>
+                    <ul style="color: var(--text-light); margin-left: 1.5rem;">
+                        <li>社内勉強会・LT会</li>
+                        <li>メンター制度</li>
+                        <li>外部研修参加支援</li>
+                        <li>技術書購入支援</li>
+                        <li>キャリア面談（年2回）</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 募集職種 -->
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h2>募集職種</h2>
+            </div>
+
+            <!-- フロントエンドエンジニア -->
+            <div class="job-card fade-in">
+                <div class="job-header">
+                    <div>
+                        <h3 style="margin-bottom: 0.5rem;">フロントエンドエンジニア</h3>
+                        <p style="color: var(--text-light);">開発部 / 正社員</p>
+                    </div>
+                    <span class="job-badge">募集中</span>
+                </div>
+                <p>
+                    最新のフレームワークを活用し、ユーザー体験を重視したWebアプリケーションの開発をお任せします。
+                    React、Vue.js、Next.jsなどを使った開発経験をお持ちの方を募集しています。
+                </p>
+                <button class="toggle-details">詳細を見る</button>
+
+                <div class="job-details">
+                    <h4>仕事内容</h4>
+                    <ul>
+                        <li>Webアプリケーションのフロントエンド設計・開発</li>
+                        <li>UIコンポーネントの設計・実装</li>
+                        <li>パフォーマンス最適化</li>
+                        <li>技術選定・アーキテクチャ設計</li>
+                        <li>コードレビュー</li>
+                    </ul>
+
+                    <h4>必須スキル</h4>
+                    <ul>
+                        <li>React、Vue.jsのいずれかの実務経験（2年以上）</li>
+                        <li>HTML、CSS、JavaScriptの深い理解</li>
+                        <li>レスポンシブデザインの実装経験</li>
+                        <li>Git/GitHubを使った開発経験</li>
+                    </ul>
+
+                    <h4>歓迎スキル</h4>
+                    <ul>
+                        <li>TypeScript の実務経験</li>
+                        <li>Next.js、Nuxt.js の開発経験</li>
+                        <li>UI/UXデザインへの理解</li>
+                        <li>アクセシビリティへの配慮</li>
+                        <li>テスト自動化の経験</li>
+                    </ul>
+
+                    <h4>給与</h4>
+                    <p style="color: var(--text-light);">年収 500万円 〜 800万円（経験・スキルを考慮）</p>
+
+                    <h4>勤務地</h4>
+                    <p style="color: var(--text-light);">東京本社（リモートワーク可）</p>
+
+                    <div style="margin-top: 2rem;">
+                        <a href="contact.html" class="btn btn-secondary">この職種に応募する</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- バックエンドエンジニア -->
+            <div class="job-card fade-in">
+                <div class="job-header">
+                    <div>
+                        <h3 style="margin-bottom: 0.5rem;">バックエンドエンジニア</h3>
+                        <p style="color: var(--text-light);">開発部 / 正社員</p>
+                    </div>
+                    <span class="job-badge">募集中</span>
+                </div>
+                <p>
+                    スケーラブルなバックエンドシステムの設計・開発をお任せします。
+                    Node.js、Python、Go などを使った開発経験をお持ちの方を募集しています。
+                </p>
+                <button class="toggle-details">詳細を見る</button>
+
+                <div class="job-details">
+                    <h4>仕事内容</h4>
+                    <ul>
+                        <li>Web APIの設計・開発</li>
+                        <li>データベース設計・最適化</li>
+                        <li>マイクロサービスアーキテクチャの構築</li>
+                        <li>システムパフォーマンスの改善</li>
+                        <li>CI/CDパイプラインの構築</li>
+                    </ul>
+
+                    <h4>必須スキル</h4>
+                    <ul>
+                        <li>Node.js、Python、Goのいずれかの実務経験（2年以上）</li>
+                        <li>RESTful API、GraphQL の設計・開発経験</li>
+                        <li>RDB（MySQL、PostgreSQL等）の実務経験</li>
+                        <li>Dockerを使った開発経験</li>
+                    </ul>
+
+                    <h4>歓迎スキル</h4>
+                    <ul>
+                        <li>AWS、GCP、Azure等のクラウド経験</li>
+                        <li>Kubernetes の運用経験</li>
+                        <li>NoSQL（MongoDB、Redis等）の経験</li>
+                        <li>負荷分散、キャッシング戦略の経験</li>
+                        <li>セキュリティ対策の知識</li>
+                    </ul>
+
+                    <h4>給与</h4>
+                    <p style="color: var(--text-light);">年収 550万円 〜 900万円（経験・スキルを考慮）</p>
+
+                    <h4>勤務地</h4>
+                    <p style="color: var(--text-light);">東京本社（リモートワーク可）</p>
+
+                    <div style="margin-top: 2rem;">
+                        <a href="contact.html" class="btn btn-secondary">この職種に応募する</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AIエンジニア -->
+            <div class="job-card fade-in">
+                <div class="job-header">
+                    <div>
+                        <h3 style="margin-bottom: 0.5rem;">AI/機械学習エンジニア</h3>
+                        <p style="color: var(--text-light);">AI研究開発部 / 正社員</p>
+                    </div>
+                    <span class="job-badge">募集中</span>
+                </div>
+                <p>
+                    AIを活用したプロダクト開発をお任せします。
+                    機械学習モデルの構築から実装、運用まで一貫して携われます。
+                </p>
+                <button class="toggle-details">詳細を見る</button>
+
+                <div class="job-details">
+                    <h4>仕事内容</h4>
+                    <ul>
+                        <li>機械学習モデルの設計・開発</li>
+                        <li>データ分析・前処理</li>
+                        <li>AIサービスの実装・最適化</li>
+                        <li>MLOpsの構築・運用</li>
+                        <li>最新技術の調査・検証</li>
+                    </ul>
+
+                    <h4>必須スキル</h4>
+                    <ul>
+                        <li>Python を使った機械学習の実務経験（2年以上）</li>
+                        <li>TensorFlow、PyTorch等のフレームワーク経験</li>
+                        <li>データ分析・統計学の知識</li>
+                        <li>機械学習アルゴリズムへの理解</li>
+                    </ul>
+
+                    <h4>歓迎スキル</h4>
+                    <ul>
+                        <li>自然言語処理の実務経験</li>
+                        <li>画像認識・コンピュータビジョンの経験</li>
+                        <li>LLM（大規模言語モデル）の活用経験</li>
+                        <li>クラウドでのML基盤構築経験</li>
+                        <li>論文執筆・学会発表の経験</li>
+                    </ul>
+
+                    <h4>給与</h4>
+                    <p style="color: var(--text-light);">年収 600万円 〜 1000万円（経験・スキルを考慮）</p>
+
+                    <h4>勤務地</h4>
+                    <p style="color: var(--text-light);">東京本社（リモートワーク可）</p>
+
+                    <div style="margin-top: 2rem;">
+                        <a href="contact.html" class="btn btn-secondary">この職種に応募する</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- インフラエンジニア -->
+            <div class="job-card fade-in">
+                <div class="job-header">
+                    <div>
+                        <h3 style="margin-bottom: 0.5rem;">インフラエンジニア / DevOps</h3>
+                        <p style="color: var(--text-light);">インフラ部 / 正社員</p>
+                    </div>
+                    <span class="job-badge">募集中</span>
+                </div>
+                <p>
+                    クラウドインフラの設計・構築・運用をお任せします。
+                    AWS、GCP、Azure等のクラウドサービスを活用した経験をお持ちの方を募集しています。
+                </p>
+                <button class="toggle-details">詳細を見る</button>
+
+                <div class="job-details">
+                    <h4>仕事内容</h4>
+                    <ul>
+                        <li>クラウドインフラの設計・構築</li>
+                        <li>CI/CDパイプラインの構築・改善</li>
+                        <li>Kubernetes環境の構築・運用</li>
+                        <li>監視・ログ分析基盤の構築</li>
+                        <li>セキュリティ対策の実施</li>
+                    </ul>
+
+                    <h4>必須スキル</h4>
+                    <ul>
+                        <li>AWS、GCP、Azureのいずれかの実務経験（2年以上）</li>
+                        <li>Infrastructure as Code（Terraform、CloudFormation等）の経験</li>
+                        <li>Linux サーバーの構築・運用経験</li>
+                        <li>ネットワークの基礎知識</li>
+                    </ul>
+
+                    <h4>歓迎スキル</h4>
+                    <ul>
+                        <li>Kubernetes の運用経験</li>
+                        <li>CI/CD（GitHub Actions、GitLab CI等）の構築経験</li>
+                        <li>監視ツール（Prometheus、Grafana等）の使用経験</li>
+                        <li>セキュリティの知識（AWS認定セキュリティ等）</li>
+                        <li>スクリプト言語（Python、Shell等）の経験</li>
+                    </ul>
+
+                    <h4>給与</h4>
+                    <p style="color: var(--text-light);">年収 550万円 〜 900万円（経験・スキルを考慮）</p>
+
+                    <h4>勤務地</h4>
+                    <p style="color: var(--text-light);">東京本社（リモートワーク可）</p>
+
+                    <div style="margin-top: 2rem;">
+                        <a href="contact.html" class="btn btn-secondary">この職種に応募する</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 選考プロセス -->
+    <section style="background: var(--bg-light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>選考プロセス</h2>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem;">
+                <div class="fade-in" style="text-align: center;">
+                    <div style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; color: white; font-size: 1.5rem; font-weight: 700;">1</div>
+                    <h4>書類選考</h4>
+                    <p style="color: var(--text-light);">履歴書・職務経歴書の審査</p>
+                </div>
+                <div class="fade-in" style="text-align: center;">
+                    <div style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; color: white; font-size: 1.5rem; font-weight: 700;">2</div>
+                    <h4>1次面接</h4>
+                    <p style="color: var(--text-light);">現場エンジニアとの技術面接</p>
+                </div>
+                <div class="fade-in" style="text-align: center;">
+                    <div style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; color: white; font-size: 1.5rem; font-weight: 700;">3</div>
+                    <h4>コーディング課題</h4>
+                    <p style="color: var(--text-light);">実践的な技術力を確認</p>
+                </div>
+                <div class="fade-in" style="text-align: center;">
+                    <div style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; color: white; font-size: 1.5rem; font-weight: 700;">4</div>
+                    <h4>最終面接</h4>
+                    <p style="color: var(--text-light);">役員との面接</p>
+                </div>
+                <div class="fade-in" style="text-align: center;">
+                    <div style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; color: white; font-size: 1.5rem; font-weight: 700;">5</div>
+                    <h4>内定</h4>
+                    <p style="color: var(--text-light);">条件面談・入社日調整</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 3rem;">
+                <p style="color: var(--text-light);">選考期間：約2〜3週間を予定しています</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTAセクション -->
+    <section>
+        <div class="container">
+            <div style="background: var(--gradient-hero); color: white; padding: 4rem 3rem; border-radius: var(--border-radius); text-align: center;">
+                <h2 style="color: white; margin-bottom: 1.5rem;">一緒に働きませんか？</h2>
+                <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.125rem; margin-bottom: 2rem;">
+                    あなたのスキルと情熱を、私たちのチームで発揮してください。
+                </p>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="contact.html" class="btn btn-primary">エントリーする</a>
+                    <a href="contact.html" class="btn btn-outline">カジュアル面談を申し込む</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>TechVision株式会社</h4>
+                    <p style="color: rgba(255, 255, 255, 0.7);">
+                        革新的なテクノロジーソリューションで<br>
+                        お客様のビジネスを支援します。
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>サービス</h4>
+                    <ul>
+                        <li><a href="services.html">Webアプリケーション開発</a></li>
+                        <li><a href="services.html">クラウドソリューション</a></li>
+                        <li><a href="services.html">AI・機械学習</a></li>
+                        <li><a href="services.html">モバイルアプリ開発</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>会社情報</h4>
+                    <ul>
+                        <li><a href="index.html">会社概要</a></li>
+                        <li><a href="news.html">ニュース</a></li>
+                        <li><a href="careers.html">採用情報</a></li>
+                        <li><a href="contact.html">お問い合わせ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>お問い合わせ</h4>
+                    <ul style="list-style: none;">
+                        <li style="color: rgba(255, 255, 255, 0.7);">
+                            〒100-0001<br>
+                            東京都千代田区千代田1-1-1
+                        </li>
+                        <li style="color: rgba(255, 255, 255, 0.7); margin-top: 0.5rem;">
+                            TEL: 03-1234-5678<br>
+                            Email: info@techvision.jp
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechVision株式会社. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

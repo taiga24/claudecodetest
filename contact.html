@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TechVisionへのお問い合わせ - お気軽にご相談ください">
+    <meta name="keywords" content="お問い合わせ, 相談, 見積もり, コンタクト">
+    <title>お問い合わせ | TechVision株式会社</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header>
+        <nav>
+            <div class="logo">TechVision</div>
+            <ul class="nav-links">
+                <li><a href="index.html">ホーム</a></li>
+                <li><a href="services.html">サービス</a></li>
+                <li><a href="news.html">ニュース</a></li>
+                <li><a href="careers.html">採用情報</a></li>
+                <li><a href="contact.html">お問い合わせ</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ページヘッダー -->
+    <section class="hero" style="min-height: 50vh;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>お問い合わせ</h1>
+                <p>お気軽にご相談ください。専門スタッフが迅速に対応いたします。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- お問い合わせフォーム -->
+    <section>
+        <div class="container">
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="card fade-in">
+                    <h2 style="margin-bottom: 2rem;">お問い合わせフォーム</h2>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">お名前 <span style="color: #EF4444;">*</span></label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">メールアドレス <span style="color: #EF4444;">*</span></label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">電話番号</label>
+                            <input type="tel" id="phone" name="phone" placeholder="例: 03-1234-5678">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="company">会社名</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="inquiry-type">お問い合わせ種別 <span style="color: #EF4444;">*</span></label>
+                            <select id="inquiry-type" name="inquiry-type" required>
+                                <option value="">選択してください</option>
+                                <option value="service">サービスに関するお問い合わせ</option>
+                                <option value="estimate">お見積もり依頼</option>
+                                <option value="partnership">パートナーシップに関するご相談</option>
+                                <option value="recruitment">採用に関するお問い合わせ</option>
+                                <option value="media">メディア・取材のお問い合わせ</option>
+                                <option value="other">その他</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">お問い合わせ内容 <span style="color: #EF4444;">*</span></label>
+                            <textarea id="message" name="message" required placeholder="できるだけ詳しくご記入ください"></textarea>
+                        </div>
+
+                        <div style="margin-bottom: 1.5rem;">
+                            <label style="display: flex; align-items: start; cursor: pointer;">
+                                <input type="checkbox" required style="margin-right: 0.5rem; margin-top: 0.25rem;">
+                                <span style="color: var(--text-light); font-size: 0.875rem;">
+                                    <a href="#" style="color: var(--primary-color); text-decoration: underline;">プライバシーポリシー</a>に同意します
+                                </span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-secondary" style="width: 100%;">送信する</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- その他のお問い合わせ方法 -->
+    <section style="background: var(--bg-light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>その他のお問い合わせ方法</h2>
+            </div>
+            <div class="cards-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+                <div class="card fade-in" style="text-align: center;">
+                    <div class="card-icon" style="margin: 0 auto 1.5rem;">📞</div>
+                    <h3>お電話でのお問い合わせ</h3>
+                    <p style="font-size: 1.25rem; font-weight: 700; color: var(--text-dark); margin: 1rem 0;">
+                        03-1234-5678
+                    </p>
+                    <p style="color: var(--text-light); font-size: 0.875rem;">
+                        受付時間: 平日 9:00〜18:00<br>
+                        （土日祝日を除く）
+                    </p>
+                </div>
+
+                <div class="card fade-in" style="text-align: center;">
+                    <div class="card-icon" style="margin: 0 auto 1.5rem;">✉️</div>
+                    <h3>メールでのお問い合わせ</h3>
+                    <p style="font-size: 1.125rem; color: var(--primary-color); margin: 1rem 0; word-break: break-all;">
+                        info@techvision.jp
+                    </p>
+                    <p style="color: var(--text-light); font-size: 0.875rem;">
+                        24時間受付<br>
+                        営業時間内に順次対応いたします
+                    </p>
+                </div>
+
+                <div class="card fade-in" style="text-align: center;">
+                    <div class="card-icon" style="margin: 0 auto 1.5rem;">📍</div>
+                    <h3>オフィスへのアクセス</h3>
+                    <p style="color: var(--text-dark); margin: 1rem 0;">
+                        〒100-0001<br>
+                        東京都千代田区千代田1-1-1<br>
+                        TechVisionビル 5F
+                    </p>
+                    <p style="color: var(--text-light); font-size: 0.875rem;">
+                        東京駅より徒歩5分
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- よくある質問 -->
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h2>よくある質問</h2>
+            </div>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="card fade-in" style="margin-bottom: 1.5rem;">
+                    <h4 style="margin-bottom: 1rem; color: var(--text-dark);">Q. 相談・見積もりは無料ですか？</h4>
+                    <p style="color: var(--text-light);">
+                        はい、ご相談・お見積もりは無料です。お気軽にお問い合わせください。
+                        プロジェクトの内容をお伺いし、最適なソリューションをご提案いたします。
+                    </p>
+                </div>
+
+                <div class="card fade-in" style="margin-bottom: 1.5rem;">
+                    <h4 style="margin-bottom: 1rem; color: var(--text-dark);">Q. 開発期間はどのくらいですか？</h4>
+                    <p style="color: var(--text-light);">
+                        プロジェクトの規模や内容によって異なりますが、
+                        小規模なWebサイトで1〜2ヶ月、中規模なWebアプリケーションで3〜6ヶ月が目安です。
+                        詳細はお打ち合わせの際にご説明させていただきます。
+                    </p>
+                </div>
+
+                <div class="card fade-in" style="margin-bottom: 1.5rem;">
+                    <h4 style="margin-bottom: 1rem; color: var(--text-dark);">Q. 小規模なプロジェクトでも対応可能ですか？</h4>
+                    <p style="color: var(--text-light);">
+                        はい、対応可能です。小規模なWebサイト制作から大規模なシステム開発まで、
+                        幅広いプロジェクトに対応しております。まずはお気軽にご相談ください。
+                    </p>
+                </div>
+
+                <div class="card fade-in" style="margin-bottom: 1.5rem;">
+                    <h4 style="margin-bottom: 1rem; color: var(--text-dark);">Q. リモートでの打ち合わせは可能ですか？</h4>
+                    <p style="color: var(--text-light);">
+                        はい、Zoom、Google Meet、Microsoft Teamsなどを使用したオンライン打ち合わせに対応しています。
+                        全国どこからでもご相談いただけます。
+                    </p>
+                </div>
+
+                <div class="card fade-in" style="margin-bottom: 1.5rem;">
+                    <h4 style="margin-bottom: 1rem; color: var(--text-dark);">Q. 保守・運用サポートは提供していますか？</h4>
+                    <p style="color: var(--text-light);">
+                        はい、提供しております。開発後の保守・運用サポート、機能追加、
+                        改善提案など、長期的なパートナーシップを重視したサービスを提供しています。
+                    </p>
+                </div>
+
+                <div class="card fade-in">
+                    <h4 style="margin-bottom: 1rem; color: var(--text-dark);">Q. 支払い方法について教えてください</h4>
+                    <p style="color: var(--text-light);">
+                        銀行振込に対応しております。プロジェクトの規模に応じて、
+                        分割払いや前金・中間金・納品時の段階的なお支払いも可能です。
+                        詳細はお打ち合わせの際にご相談ください。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 営業時間・アクセス情報 -->
+    <section style="background: var(--bg-light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>会社情報</h2>
+            </div>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="card fade-in">
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+                        <div>
+                            <h4 style="margin-bottom: 1rem;">本社</h4>
+                            <p style="color: var(--text-light); line-height: 1.8;">
+                                <strong>住所：</strong><br>
+                                〒100-0001<br>
+                                東京都千代田区千代田1-1-1<br>
+                                TechVisionビル 5F<br><br>
+                                <strong>アクセス：</strong><br>
+                                JR東京駅 徒歩5分<br>
+                                東京メトロ大手町駅 徒歩3分
+                            </p>
+                        </div>
+                        <div>
+                            <h4 style="margin-bottom: 1rem;">大阪支社</h4>
+                            <p style="color: var(--text-light); line-height: 1.8;">
+                                <strong>住所：</strong><br>
+                                〒530-0001<br>
+                                大阪府大阪市北区梅田1-1-1<br>
+                                梅田ビル 10F<br><br>
+                                <strong>アクセス：</strong><br>
+                                JR大阪駅 徒歩5分<br>
+                                阪急梅田駅 徒歩3分
+                            </p>
+                        </div>
+                    </div>
+                    <hr style="margin: 2rem 0; border: none; border-top: 1px solid var(--border-color);">
+                    <div>
+                        <h4 style="margin-bottom: 1rem;">営業時間</h4>
+                        <p style="color: var(--text-light); line-height: 1.8;">
+                            平日 9:00〜18:00<br>
+                            （土日祝日を除く）
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTAセクション -->
+    <section>
+        <div class="container">
+            <div style="background: var(--gradient-hero); color: white; padding: 4rem 3rem; border-radius: var(--border-radius); text-align: center;">
+                <h2 style="color: white; margin-bottom: 1.5rem;">まずはお気軽にご相談ください</h2>
+                <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.125rem; margin-bottom: 2rem;">
+                    お客様のビジネス課題を解決する最適なソリューションをご提案いたします。<br>
+                    初回のご相談は無料です。
+                </p>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="#contact-form" class="btn btn-primary">フォームから問い合わせ</a>
+                    <a href="tel:03-1234-5678" class="btn btn-outline">電話で問い合わせ</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>TechVision株式会社</h4>
+                    <p style="color: rgba(255, 255, 255, 0.7);">
+                        革新的なテクノロジーソリューションで<br>
+                        お客様のビジネスを支援します。
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>サービス</h4>
+                    <ul>
+                        <li><a href="services.html">Webアプリケーション開発</a></li>
+                        <li><a href="services.html">クラウドソリューション</a></li>
+                        <li><a href="services.html">AI・機械学習</a></li>
+                        <li><a href="services.html">モバイルアプリ開発</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>会社情報</h4>
+                    <ul>
+                        <li><a href="index.html">会社概要</a></li>
+                        <li><a href="news.html">ニュース</a></li>
+                        <li><a href="careers.html">採用情報</a></li>
+                        <li><a href="contact.html">お問い合わせ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>お問い合わせ</h4>
+                    <ul style="list-style: none;">
+                        <li style="color: rgba(255, 255, 255, 0.7);">
+                            〒100-0001<br>
+                            東京都千代田区千代田1-1-1
+                        </li>
+                        <li style="color: rgba(255, 255, 255, 0.7); margin-top: 0.5rem;">
+                            TEL: 03-1234-5678<br>
+                            Email: info@techvision.jp
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechVision株式会社. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
